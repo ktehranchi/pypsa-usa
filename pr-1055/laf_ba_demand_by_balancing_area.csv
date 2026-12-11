@@ -1,0 +1,8 @@
+balancing_area,share_inside_develop,share_inside_branch,demand_TWh_develop,demand_TWh_branch,delta_TWh
+CISO,1.0,0.9989,211.3175,211.0937,-0.2238
+LDWP,1.0,1.0,27.0063,27.0063,0.0
+PACW,1.0,0.1824,20.6734,3.7709,-16.9025
+BANC,1.0,1.0,17.388,17.388,0.0
+WALC,1.0,0.1757,8.8801,1.5603,-7.3198
+IID,1.0,1.0,3.5756,3.5756,0.0
+TIDC,1.0,1.0,2.7198,2.7198,0.0

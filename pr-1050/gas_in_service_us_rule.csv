@@ -1,0 +1,231 @@
+year,technology,before_mw,after_mw,delta_mw
+2025,Combined cycle,321525.2,321525.2,0.0
+2025,Combustion turbine,154102.7,151335.1,-2767.6
+2025,Steam turbine,42580.9,61362.3,18781.4
+2025,Internal combustion,6700.2,6700.2,0.0
+2025,Other gas technology,0.0,0.0,0.0
+2026,Combined cycle,324395.1,324395.1,0.0
+2026,Combustion turbine,156226.7,153545.2,-2681.5
+2026,Steam turbine,39785.1,60258.8,20473.7
+2026,Internal combustion,7091.3,7091.3,0.0
+2026,Other gas technology,0.0,0.0,0.0
+2027,Combined cycle,326272.8,326272.8,0.0
+2027,Combustion turbine,158793.3,157199.6,-1593.7
+2027,Steam turbine,35405.1,58188.7,22783.6
+2027,Internal combustion,7128.3,7128.3,0.0
+2027,Other gas technology,0.0,0.0,0.0
+2028,Combined cycle,328266.7,328266.7,0.0
+2028,Combustion turbine,158730.0,156628.9,-2101.1
+2028,Steam turbine,30215.7,57384.6,27168.9
+2028,Internal combustion,7135.1,7135.1,0.0
+2028,Other gas technology,0.0,0.0,0.0
+2029,Combined cycle,329320.7,329320.7,0.0
+2029,Combustion turbine,159241.6,156769.3,-2472.3
+2029,Steam turbine,23571.4,54643.8,31072.4
+2029,Internal combustion,7088.1,7088.1,0.0
+2029,Other gas technology,0.0,0.0,0.0
+2030,Combined cycle,329584.7,329584.7,0.0
+2030,Combustion turbine,158358.6,156975.5,-1383.1
+2030,Steam turbine,17408.7,53610.6,36201.9
+2030,Internal combustion,7061.3,7061.3,0.0
+2030,Other gas technology,0.0,0.0,0.0
+2031,Combined cycle,328728.3,328728.3,0.0
+2031,Combustion turbine,157259.0,156329.7,-929.3
+2031,Steam turbine,15087.0,51548.5,36461.5
+2031,Internal combustion,7009.6,7009.6,0.0
+2031,Other gas technology,0.0,0.0,0.0
+2032,Combined cycle,327842.4,327842.4,0.0
+2032,Combustion turbine,156975.5,155792.5,-1183.0
+2032,Steam turbine,10607.6,49329.5,38721.9
+2032,Internal combustion,7007.4,7007.4,0.0
+2032,Other gas technology,0.0,0.0,0.0
+2033,Combined cycle,327782.2,327782.2,0.0
+2033,Combustion turbine,156329.7,155660.7,-669.0
+2033,Steam turbine,8946.8,46017.8,37071.0
+2033,Internal combustion,6996.5,6996.5,0.0
+2033,Other gas technology,0.0,0.0,0.0
+2034,Combined cycle,327539.6,327539.6,0.0
+2034,Combustion turbine,155792.5,155193.8,-598.7
+2034,Steam turbine,7102.0,42589.9,35487.9
+2034,Internal combustion,6983.4,6983.4,0.0
+2034,Other gas technology,0.0,0.0,0.0
+2035,Combined cycle,327418.3,327418.3,0.0
+2035,Combustion turbine,155660.7,155130.8,-529.9
+2035,Steam turbine,6661.5,39785.1,33123.6
+2035,Internal combustion,6963.0,6963.0,0.0
+2035,Other gas technology,0.0,0.0,0.0
+2036,Combined cycle,327163.3,327163.3,0.0
+2036,Combustion turbine,155193.8,154997.6,-196.2
+2036,Steam turbine,4558.1,35405.1,30847.0
+2036,Internal combustion,6921.4,6921.4,0.0
+2036,Other gas technology,0.0,0.0,0.0
+2037,Combined cycle,326586.0,326586.0,0.0
+2037,Combustion turbine,155130.8,154564.3,-566.5
+2037,Steam turbine,3785.3,30215.7,26430.4
+2037,Internal combustion,6898.4,6898.4,0.0
+2037,Other gas technology,0.0,0.0,0.0
+2038,Combined cycle,326545.5,326545.5,0.0
+2038,Combustion turbine,154997.6,154064.2,-933.4
+2038,Steam turbine,3735.5,23571.4,19835.9
+2038,Internal combustion,6885.3,6885.3,0.0
+2038,Other gas technology,0.0,0.0,0.0
+2039,Combined cycle,326313.8,326313.8,0.0
+2039,Combustion turbine,154564.3,153354.7,-1209.6
+2039,Steam turbine,3725.5,17408.7,13683.2
+2039,Internal combustion,6873.0,6873.0,0.0
+2039,Other gas technology,0.0,0.0,0.0
+2040,Combined cycle,326037.1,326037.1,0.0
+2040,Combustion turbine,154064.2,152515.2,-1549.0
+2040,Steam turbine,2903.2,15087.0,12183.8
+2040,Internal combustion,6863.6,6863.6,0.0
+2040,Other gas technology,0.0,0.0,0.0
+2041,Combined cycle,325569.2,325569.2,0.0
+2041,Combustion turbine,153354.7,151730.9,-1623.8
+2041,Steam turbine,2880.0,10607.6,7727.6
+2041,Internal combustion,6818.3,6818.3,0.0
+2041,Other gas technology,0.0,0.0,0.0
+2042,Combined cycle,324191.8,324191.8,0.0
+2042,Combustion turbine,152515.2,150101.0,-2414.2
+2042,Steam turbine,2798.7,8946.8,6148.1
+2042,Internal combustion,6804.4,6804.4,0.0
+2042,Other gas technology,0.0,0.0,0.0
+2043,Combined cycle,323678.2,323678.2,0.0
+2043,Combustion turbine,151730.9,148609.2,-3121.7
+2043,Steam turbine,2742.9,7102.0,4359.1
+2043,Internal combustion,6753.2,6753.2,0.0
+2043,Other gas technology,0.0,0.0,0.0
+2044,Combined cycle,322163.1,322163.1,0.0
+2044,Combustion turbine,150101.0,147406.9,-2694.1
+2044,Steam turbine,2678.1,6661.5,3983.4
+2044,Internal combustion,6745.8,6745.8,0.0
+2044,Other gas technology,0.0,0.0,0.0
+2045,Combined cycle,319329.7,319329.7,0.0
+2045,Combustion turbine,148609.2,145073.4,-3535.8
+2045,Steam turbine,2648.1,4558.1,1910.0
+2045,Internal combustion,6723.3,6723.3,0.0
+2045,Other gas technology,0.0,0.0,0.0
+2046,Combined cycle,317335.1,317335.1,0.0
+2046,Combustion turbine,147406.9,143742.1,-3664.8
+2046,Steam turbine,2598.1,3785.3,1187.2
+2046,Internal combustion,6719.6,6719.6,0.0
+2046,Other gas technology,0.0,0.0,0.0
+2047,Combined cycle,315070.9,315070.9,0.0
+2047,Combustion turbine,145073.4,141029.6,-4043.8
+2047,Steam turbine,2483.3,3735.5,1252.2
+2047,Internal combustion,6695.4,6695.4,0.0
+2047,Other gas technology,0.0,0.0,0.0
+2048,Combined cycle,312812.7,312812.7,0.0
+2048,Combustion turbine,143742.1,136930.2,-6811.9
+2048,Steam turbine,2389.8,3725.5,1335.7
+2048,Internal combustion,6636.6,6636.6,0.0
+2048,Other gas technology,0.0,0.0,0.0
+2049,Combined cycle,306488.3,306488.3,0.0
+2049,Combustion turbine,141029.6,135139.9,-5889.7
+2049,Steam turbine,2373.6,2903.2,529.6
+2049,Internal combustion,6595.2,6595.2,0.0
+2049,Other gas technology,0.0,0.0,0.0
+2050,Combined cycle,303786.2,303786.2,0.0
+2050,Combustion turbine,136930.2,133485.4,-3444.8
+2050,Steam turbine,2342.8,2880.0,537.2
+2050,Internal combustion,6588.7,6588.7,0.0
+2050,Other gas technology,0.0,0.0,0.0
+2051,Combined cycle,301459.7,301459.7,0.0
+2051,Combustion turbine,135139.9,132725.5,-2414.4
+2051,Steam turbine,1919.1,2798.7,879.6
+2051,Internal combustion,6566.3,6566.3,0.0
+2051,Other gas technology,0.0,0.0,0.0
+2052,Combined cycle,299315.9,299315.9,0.0
+2052,Combustion turbine,133485.4,128012.1,-5473.3
+2052,Steam turbine,1832.7,2742.9,910.2
+2052,Internal combustion,6566.3,6566.3,0.0
+2052,Other gas technology,0.0,0.0,0.0
+2053,Combined cycle,297993.6,297993.6,0.0
+2053,Combustion turbine,132725.5,112232.1,-20493.4
+2053,Steam turbine,1819.7,2678.1,858.4
+2053,Internal combustion,6549.9,6549.9,0.0
+2053,Other gas technology,0.0,0.0,0.0
+2054,Combined cycle,294860.5,294860.5,0.0
+2054,Combustion turbine,128012.1,90414.1,-37598.0
+2054,Steam turbine,1815.7,2648.1,832.4
+2054,Internal combustion,6542.4,6542.4,0.0
+2054,Other gas technology,0.0,0.0,0.0
+2055,Combined cycle,281505.0,281505.0,0.0
+2055,Combustion turbine,112232.1,69364.9,-42867.2
+2055,Steam turbine,1760.2,2598.1,837.9
+2055,Internal combustion,6529.7,6529.7,0.0
+2055,Other gas technology,0.0,0.0,0.0
+2056,Combined cycle,261701.4,261701.4,0.0
+2056,Combustion turbine,90414.1,60237.7,-30176.4
+2056,Steam turbine,1742.7,2483.3,740.6
+2056,Internal combustion,6363.9,6363.9,0.0
+2056,Other gas technology,0.0,0.0,0.0
+2057,Combined cycle,217805.1,217805.1,0.0
+2057,Combustion turbine,69364.9,56836.8,-12528.1
+2057,Steam turbine,1675.1,2389.8,714.7
+2057,Internal combustion,6173.5,6173.5,0.0
+2057,Other gas technology,0.0,0.0,0.0
+2058,Combined cycle,175085.2,175085.2,0.0
+2058,Combustion turbine,60237.7,53344.6,-6893.1
+2058,Steam turbine,1667.1,2373.6,706.5
+2058,Internal combustion,6127.6,6127.6,0.0
+2058,Other gas technology,0.0,0.0,0.0
+2059,Combined cycle,153667.4,153667.4,0.0
+2059,Combustion turbine,56836.8,52059.4,-4777.4
+2059,Steam turbine,1629.0,2342.8,713.8
+2059,Internal combustion,6077.7,6077.7,0.0
+2059,Other gas technology,0.0,0.0,0.0
+2060,Combined cycle,140829.1,140829.1,0.0
+2060,Combustion turbine,53344.6,49598.1,-3746.5
+2060,Steam turbine,1580.3,1919.1,338.8
+2060,Internal combustion,5908.7,5908.7,0.0
+2060,Other gas technology,0.0,0.0,0.0
+2061,Combined cycle,132044.9,132044.9,0.0
+2061,Combustion turbine,52059.4,46176.9,-5882.5
+2061,Steam turbine,1502.6,1832.7,330.1
+2061,Internal combustion,5823.0,5823.0,0.0
+2061,Other gas technology,0.0,0.0,0.0
+2062,Combined cycle,126800.2,126800.2,0.0
+2062,Combustion turbine,49598.1,43237.7,-6360.4
+2062,Steam turbine,1498.6,1819.7,321.1
+2062,Internal combustion,5790.0,5790.0,0.0
+2062,Other gas technology,0.0,0.0,0.0
+2063,Combined cycle,121671.1,121671.1,0.0
+2063,Combustion turbine,46176.9,41408.9,-4768.0
+2063,Steam turbine,1490.0,1815.7,325.7
+2063,Internal combustion,5587.6,5587.6,0.0
+2063,Other gas technology,0.0,0.0,0.0
+2064,Combined cycle,114539.2,114539.2,0.0
+2064,Combustion turbine,43237.7,39475.7,-3762.0
+2064,Steam turbine,1490.0,1760.2,270.2
+2064,Internal combustion,5576.9,5576.9,0.0
+2064,Other gas technology,0.0,0.0,0.0
+2065,Combined cycle,109721.9,109721.9,0.0
+2065,Combustion turbine,41408.9,37020.0,-4388.9
+2065,Steam turbine,1485.0,1742.7,257.7
+2065,Internal combustion,5178.6,5178.6,0.0
+2065,Other gas technology,0.0,0.0,0.0
+2066,Combined cycle,100983.3,100983.3,0.0
+2066,Combustion turbine,39475.7,33250.8,-6224.9
+2066,Steam turbine,1485.0,1675.1,190.1
+2066,Internal combustion,4924.2,4924.2,0.0
+2066,Other gas technology,0.0,0.0,0.0
+2067,Combined cycle,93627.0,93627.0,0.0
+2067,Combustion turbine,37020.0,32849.3,-4170.7
+2067,Steam turbine,265.5,1667.1,1401.6
+2067,Internal combustion,4857.2,4857.2,0.0
+2067,Other gas technology,0.0,0.0,0.0
+2068,Combined cycle,89658.4,89658.4,0.0
+2068,Combustion turbine,33250.8,31064.9,-2185.9
+2068,Steam turbine,264.9,1629.0,1364.1
+2068,Internal combustion,4832.5,4832.5,0.0
+2068,Other gas technology,0.0,0.0,0.0
+2069,Combined cycle,81297.6,81297.6,0.0
+2069,Combustion turbine,32849.3,27563.5,-5285.8
+2069,Steam turbine,158.7,1580.3,1421.6
+2069,Internal combustion,4423.6,4423.6,0.0
+2069,Other gas technology,0.0,0.0,0.0
+2070,Combined cycle,76229.6,76229.6,0.0
+2070,Combustion turbine,31064.9,26423.5,-4641.4
+2070,Steam turbine,153.2,1502.6,1349.4
+2070,Internal combustion,4350.1,4350.1,0.0
+2070,Other gas technology,0.0,0.0,0.0

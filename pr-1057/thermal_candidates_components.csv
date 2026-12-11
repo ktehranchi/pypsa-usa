@@ -1,0 +1,31 @@
+case,stage,component,n_base,n_head,index_equal,only_base,only_head,cols_only_base,cols_only_head,static_cols_differing,static_max_abs_diff,dynamic_attrs_differing,dynamic_max_abs_diff,head_region_columns,equivalent
+test c4,add_extra_components,Bus,4,4,True,,,,,,0.0,,0.0,,True
+test c4,add_extra_components,Line,0,0,True,,,,,,0.0,,0.0,,True
+test c4,add_extra_components,Link,6,6,True,,,,,,0.0,,0.0,,True
+test c4,add_extra_components,Transformer,0,0,True,,,,,,0.0,,0.0,,True
+test c4,add_extra_components,Generator,98,99,False,p10 CCGT;p10 OCGT;p11 CCGT;p11 OCGT;p8 OCGT;p9 CCGT;p9 OCGT,p10 CCGT_2030;p10 OCGT_2030;p11 CCGT_2030;p11 OCGT_2030;p8 CCGT_2030;p8 OCGT_2030;p9 CCGT_2030;p9 OCGT_2030,,unit_size_mw,heat_rate;marginal_cost;vom_cost,10.7241,marginal_cost[columns];marginal_cost;p_max_pu[columns],0.036771145975443176,cf_source;region_level;resource_region,False
+test c4,add_extra_components,StorageUnit,9,9,True,,,,,,0.0,,0.0,region_level;resource_region,True
+test c4,add_extra_components,Store,0,0,True,,,,,,0.0,,0.0,,True
+test c4,add_extra_components,Load,4,4,True,,,,,,0.0,,0.0,,True
+test c4,add_extra_components,Carrier,16,16,True,,,,,,0.0,,0.0,,True
+test c4,add_extra_components,GlobalConstraint,0,0,True,,,,,,0.0,,0.0,,True
+test c4c,add_extra_components,Bus,4,4,True,,,,,,0.0,,0.0,,True
+test c4c,add_extra_components,Line,0,0,True,,,,,,0.0,,0.0,,True
+test c4c,add_extra_components,Link,6,6,True,,,,,,0.0,,0.0,,True
+test c4c,add_extra_components,Transformer,0,0,True,,,,,,0.0,,0.0,,True
+test c4c,add_extra_components,Generator,1609,1036,False,CAES Alamitos Energy Center_62115_1A;CAES Alamitos Energy Center_62115_1B;CAES Alamitos Energy Center_62115_1S;CAES Huntington Beach Energy Project_62116_1A;CAES Huntington Beach Energy Project_62116_1B;CAES Huntington Beach Energy Project_62116_1S;CAera San Ardo Cogen Facility_55184_UN-B;CAgnews Power Plant_50748_GEN1;CAgnews Power Plant_50748_GEN2;CAgua Mansa Power Plant_55951_AMP1,p10 CCGT_2030;p10 OCGT_2030;p11 CCGT_2030;p11 OCGT_2030;p8 CCGT_2030;p8 OCGT_2030;p9 CCGT_2030;p9 OCGT_2030,,unit_size_mw,heat_rate;marginal_cost;vom_cost,10.7241,marginal_cost[columns];marginal_cost;p_max_pu[columns],0.7705000000000126,cf_source;region_level;resource_region,False
+test c4c,add_extra_components,StorageUnit,9,9,True,,,,,,0.0,,0.0,region_level;resource_region,True
+test c4c,add_extra_components,Store,0,0,True,,,,,,0.0,,0.0,,True
+test c4c,add_extra_components,Load,4,4,True,,,,,,0.0,,0.0,,True
+test c4c,add_extra_components,Carrier,16,16,True,,,,,,0.0,,0.0,,True
+test c4c,add_extra_components,GlobalConstraint,0,0,True,,,,,,0.0,,0.0,,True
+tutorial c4,add_extra_components,Bus,4,4,True,,,,,,0.0,,0.0,,True
+tutorial c4,add_extra_components,Line,0,0,True,,,,,,0.0,,0.0,,True
+tutorial c4,add_extra_components,Link,6,6,True,,,,,,0.0,,0.0,,True
+tutorial c4,add_extra_components,Transformer,0,0,True,,,,,,0.0,,0.0,,True
+tutorial c4,add_extra_components,Generator,56,60,False,p10 CCGT;p10 OCGT;p10 coal;p11 CCGT;p11 OCGT;p8 OCGT;p9 CCGT;p9 OCGT,p10 CCGT_2050;p10 OCGT_2050;p10 coal_2050;p11 CCGT_2050;p11 OCGT_2050;p11 coal_2050;p8 CCGT_2050;p8 OCGT_2050;p8 coal_2050;p9 CCGT_2050,,unit_size_mw,fuel_cost;heat_rate;marginal_cost;ramp_limit_down;ramp_limit_up;vom_cost,10.7241,marginal_cost[columns];marginal_cost;p_max_pu[columns],0.036771145975443176,cf_source;region_level;resource_region,False
+tutorial c4,add_extra_components,StorageUnit,13,13,True,,,,,,0.0,,0.0,region_level;resource_region,True
+tutorial c4,add_extra_components,Store,0,0,True,,,,,,0.0,,0.0,,True
+tutorial c4,add_extra_components,Load,4,4,True,,,,,,0.0,,0.0,,True
+tutorial c4,add_extra_components,Carrier,20,20,True,,,,,,0.0,,0.0,,True
+tutorial c4,add_extra_components,GlobalConstraint,0,0,True,,,,,,0.0,,0.0,,True
